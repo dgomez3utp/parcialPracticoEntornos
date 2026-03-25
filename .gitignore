@@ -1,3 +1,4 @@
-__pycache__/
 enotorno_virtual/
+__pycache__/
 .env
+*.pyc
